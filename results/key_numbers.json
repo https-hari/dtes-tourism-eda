@@ -1,0 +1,93 @@
+{
+  "sentinel_rows_L4": 114104,
+  "undefined_code0_rows": 3739,
+  "govt_reimb_trips": 4532,
+  "govt_reimb_amount_unknown": 2843,
+  "spend_median_unweighted": 7850.0,
+  "spend_mean_unweighted": 18784.357,
+  "spend_median_weighted": 6500.0,
+  "spend_mean_weighted": 15903.878,
+  "iqr_outliers_log_spend": 1760,
+  "pca_pc1_pc2_cum_%": 46.65,
+  "kmeans_k": 7,
+  "regression": {
+    "Baseline (train mean)": -0.0,
+    "Linear regression": 0.646,
+    "Ridge": 0.646,
+    "Lasso": 0.646,
+    "Random forest": 0.675,
+    "LightGBM": 0.706,
+    "Ridge (nested-tuned)": 0.646,
+    "LightGBM (tuned)": 0.703
+  },
+  "regression_medae_rs": {
+    "Baseline (train mean)": 5479.712,
+    "Linear regression": 2993.824,
+    "Ridge": 2993.854,
+    "Lasso": 2990.905,
+    "Random forest": 2738.506,
+    "LightGBM": 2635.335,
+    "Ridge (nested-tuned)": 2993.431,
+    "LightGBM (tuned)": 2614.662
+  },
+  "nested_cv_regression": {
+    "LightGBM": {
+      "R2_mean": 0.701,
+      "R2_std": 0.004,
+      "MedAE_Rs_mean": 2649.625,
+      "MedAE_Rs_std": 15.366
+    },
+    "Ridge": {
+      "R2_mean": 0.649,
+      "R2_std": 0.004,
+      "MedAE_Rs_mean": 2991.841,
+      "MedAE_Rs_std": 35.608
+    }
+  },
+  "vif_max_all": 101.987,
+  "vif_max_reduced": 1.412,
+  "classification_macroF1": {
+    "Baseline (most frequent)": 0.071,
+    "Logistic regression (balanced)": 0.404,
+    "Random forest (balanced)": 0.445,
+    "LightGBM (balanced)": 0.515,
+    "LightGBM (tuned weights)": 0.522,
+    "LightGBM (SMOTE + weights)": 0.521
+  },
+  "classification_macroPRAUC": {
+    "Logistic regression (balanced)": 0.471,
+    "Random forest (balanced)": 0.49,
+    "LightGBM (balanced)": 0.556,
+    "LightGBM (tuned weights)": 0.557,
+    "LightGBM (SMOTE + weights)": 0.556
+  },
+  "package_model": {
+    "package share in test %": 4.059,
+    "ROC-AUC": 0.957,
+    "PR-AUC": 0.671,
+    "F1 at chosen threshold": 0.615,
+    "threshold (from validation)": 0.88
+  },
+  "package_model_no_operator_flags": {
+    "ROC-AUC": 0.942,
+    "PR-AUC": 0.577,
+    "F1 at chosen threshold": 0.546,
+    "threshold (from validation)": 0.84
+  },
+  "improved_models": {
+    "Regression (log spend) | LightGBM, same features, native categories": 0.714,
+    "Regression (log spend) | LightGBM, + new trip features": 0.741,
+    "Classification (mode) | LightGBM, same features, native categories": 0.531,
+    "Classification (mode) | LightGBM, + new trip features": 0.581,
+    "Classification (mode) | LightGBM, + new features + second mode (borderline)": 0.682
+  },
+  "medical_median_urban_wtd": 18740.0,
+  "medical_median_rural_wtd": 12900.0,
+  "unweighted_minus_weighted_mean_CI": [
+    2413,
+    3329
+  ],
+  "cda_fdr_rejected": 7,
+  "cda_total_hypotheses": 7,
+  "cda_min_power": 1.0
+}

@@ -1,0 +1,5 @@
+,R2,R2,RMSE (log),RMSE (log),MAE (log),MAE (log),MedAE (Rs),MedAE (Rs)
+,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,
+LightGBM,0.701,0.004,0.682,0.005,0.505,0.004,2649.625,15.366
+Ridge,0.649,0.004,0.738,0.005,0.553,0.003,2991.841,35.608

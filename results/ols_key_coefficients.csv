@@ -1,0 +1,28 @@
+,coef,p,effect on spend %
+log_nights,0.715,0.0,104.502
+members,0.265,0.0,30.381
+log_mpce,0.328,0.0,38.875
+is_package,0.352,0.0,42.139
+online_direct,0.221,0.0,24.791
+tour_guide,0.141,0.0,15.125
+month_sin,-0.005,0.118,-0.513
+month_cos,0.031,0.0,3.16
+purpose=Holiday/leisure,-1.029,0.0,-64.275
+purpose=Pilgrimage/religious,-1.018,0.0,-63.88
+purpose=Shopping,0.294,0.0,34.169
+mode_group=Bus,-0.973,0.0,-62.197
+mode_group=Hired vehicle,-0.597,0.0,-44.932
+mode_group=Other,-1.129,0.0,-67.651
+mode_group=Own vehicle,-0.602,0.0,-45.232
+mode_group=Train,-0.958,0.0,-61.629
+stay=Friends and relatives,-0.622,0.0,-46.331
+stay=Guest house,0.241,0.0,27.252
+stay=Homestay,0.313,0.0,36.749
+stay=Hotel,0.366,0.0,44.185
+stay=Other commercial,0.33,0.0,39.06
+stay=Other non-commercial,-0.456,0.0,-36.644
+stay=Rented house,0.042,0.099,4.267
+destination=Other state,0.221,0.0,24.676
+destination=Port of departure (international),-0.049,0.383,-4.817
+destination=Within district,-0.356,0.0,-29.976
+sector_label=Urban,-0.082,0.0,-7.845

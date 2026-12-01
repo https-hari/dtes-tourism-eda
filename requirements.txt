@@ -1,0 +1,15 @@
+pandas
+pyarrow
+numpy
+openpyxl
+matplotlib
+seaborn
+plotly
+missingno
+scipy
+statsmodels
+scikit-learn
+lightgbm
+shap
+jupyter
+ipykernel

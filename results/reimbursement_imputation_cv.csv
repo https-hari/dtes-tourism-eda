@@ -1,0 +1,5 @@
+,CV RMSE (log amount)
+Median of known,1.676
+Median by purpose,1.546
+Linear regression,0.865
+LightGBM,0.85

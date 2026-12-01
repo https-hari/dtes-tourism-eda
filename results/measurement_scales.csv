@@ -1,0 +1,19 @@
+variable,meaning,measurement scale
+purpose,Leading purpose of trip,Nominal
+mode_group,Major mode of travel (grouped),Nominal
+stay,Major type of stay,Nominal
+destination,Main destination (within district / state / other state / abroad),Ordinal
+month,Trip starting month,Ordinal (cyclic)
+sector_label,Rural / urban,Nominal
+home_state_name,State of residence,Nominal
+religion_label,Religion of household,Nominal
+social_group_label,Social group of household,Nominal
+hh_type_label,Household type (livelihood),Nominal
+mpce_quintile,Monthly per-capita consumption quintile,Ordinal
+is_package,Package trip (0/1),Nominal (binary)
+members,Household members on the trip,Ratio (count)
+nights,Nights spent away,Ratio (count)
+mean_age,Mean age of trip members,Ratio
+mpce,Monthly per-capita consumption (Rs),Ratio
+spend,Total trip expenditure (Rs),Ratio
+weight,Survey multiplier / 100,Ratio

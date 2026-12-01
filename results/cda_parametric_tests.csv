@@ -1,0 +1,6 @@
+hypothesis,test,statistic,p-value,effect size,effect measure,post-hoc power,p_fdr_bh,reject_fdr_0.05
+H1 spend differs by mode of travel,One-way ANOVA,3528.940393745285,0.0,0.11322122721067361,eta^2,1.0,0.0,True
+H1 spend differs by mode of travel,Welch ANOVA (unequal variances),5147.77112933564,0.0,0.11322122721067361,eta^2,1.0,0.0,True
+H2 spend differs by purpose,One-way ANOVA,7347.440357194467,0.0,0.1375561769461431,eta^2,1.0,0.0,True
+H2 spend differs by purpose,Welch ANOVA (unequal variances),7176.434557611129,0.0,0.1375561769461431,eta^2,1.0,0.0,True
+H5 urban > rural spend on medical trips,"Welch t-test (one-sided, log spend)",27.185222989423867,6.746898001979191e-161,0.26770110627960725,Cohen's d,1.0,6.746898001979191e-161,True

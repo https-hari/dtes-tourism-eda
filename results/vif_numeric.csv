@@ -1,0 +1,14 @@
+feature,VIF,flag
+log_nights,1.024714852578859,ok
+members,2.996269300385327,ok
+mean_age,101.98684196889602,severe (>10)
+max_age,32.13127281354167,severe (>10)
+min_age,37.33090579899577,severe (>10)
+log_mpce,1.4126935513009842,ok
+hh_size,1.398978174986695,ok
+is_package,1.2313032798280041,ok
+online_operator,1.1291380451348139,ok
+offline_operator,1.1445234982333958,ok
+online_direct,1.1021726558358569,ok
+offline_direct,1.0066076939388318,ok
+tour_guide,1.1088491621434795,ok

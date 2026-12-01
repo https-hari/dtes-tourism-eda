@@ -1,0 +1,27 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# MoSPI unit-level microdata: do not redistribute (MoSPI terms of use)
+raw/
+processed/
+data_set_B28/
+data_set_B28.zip
+*.parquet
+*.csv.zip
+
+# MoSPI documents: link to the source instead of copying them
+docs/
+
+# working copies and bundles
+notebooks/DTES_analysis.ipynb
+notebooks/DTES_analysis (1).ipynb
+notebooks/figures/
+notebooks/results/
+final/*.zip
+final/CHANGES.md
+/*.png
+report/*.zip

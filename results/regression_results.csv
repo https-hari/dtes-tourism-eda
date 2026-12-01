@@ -1,0 +1,9 @@
+model,R2,RMSE (log),MAE (log),MedAE (Rs)
+Baseline (train mean),-0.0,1.238,0.975,5479.712
+Linear regression,0.646,0.737,0.553,2993.824
+Ridge,0.646,0.737,0.553,2993.854
+Lasso,0.646,0.737,0.553,2990.905
+Random forest,0.675,0.706,0.526,2738.506
+LightGBM,0.706,0.671,0.5,2635.335
+Ridge (nested-tuned),0.646,0.737,0.553,2993.431
+LightGBM (tuned),0.703,0.675,0.5,2614.662

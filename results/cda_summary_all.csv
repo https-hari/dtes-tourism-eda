@@ -1,0 +1,8 @@
+hypothesis,test,statistic,p-value,effect size,effect measure,post-hoc power,MDES (80% power),power scale,p_fdr_bh,reject_fdr_0.05
+H1 spend differs by mode of travel,Kruskal-Wallis,15034.855817484811,0.0,0.10878820154037765,epsilon^2,1.0,0.009634323095328405,Cohen f,0.0,True
+H2 spend differs by purpose,Kruskal-Wallis,18557.944488637062,0.0,0.134280330301347,epsilon^2,1.0,0.008881987164978448,Cohen f,0.0,True
+H3 package use depends on MPCE quintile,Chi-square independence,603.834263275415,2.29287074679082e-129,0.06609956018931834,Cramer's V,1.0,0.009292977625379418,Cohen w,2.6750158712559568e-129,True
+H4 online booking depends on rural/urban,Chi-square independence,6705.495095909724,0.0,0.22026988150716797,Cramer's V,1.0,0.007538071278117463,Cohen w,0.0,True
+H5 urban > rural spend on medical trips,Mann-Whitney U (one-sided),298885954.0,6.568171216441835e-159,0.1521301065112426,rank-biserial r,1.0,0.02498607617888859,Cohen d (ARE),9.19543970301857e-159,True
+H6 pilgrimage trip months not uniform,Chi-square goodness of fit,6386.884280543872,0.0,0.32268569878434217,Cohen's w,1.0,0.016550527931940586,Cohen w,0.0,True
+H7 unweighted != weighted mean spend,FSU cluster bootstrap (Wald z),12.401901937956264,2.5519352942119895e-35,0.06584959920903109,std diff,1.0,,Wald z,2.5519352942119895e-35,True

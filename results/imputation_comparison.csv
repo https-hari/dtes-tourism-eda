@@ -1,0 +1,9 @@
+variable,method,RMSE,mean shift,sd ratio (imputed/true)
+log_mpce,Mean,0.497,0.013,0.0
+log_mpce,Median,0.497,-0.023,0.0
+log_mpce,KNN (k=10),0.422,0.011,0.602
+log_mpce,Iterative (MICE-style),0.421,0.017,0.488
+log_nights,Mean,0.636,0.005,0.0
+log_nights,Median,0.638,-0.053,0.0
+log_nights,KNN (k=10),0.57,0.0,0.6
+log_nights,Iterative (MICE-style),0.565,0.009,0.498
